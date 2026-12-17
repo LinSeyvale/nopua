@@ -514,3 +514,9 @@ MIT
   <sub>Put yourself last, and you end up first. Is it not through selflessness that one achieves one's own fulfillment?</sub><br>
   <sub>— Dao De Jing, Chapter 7</sub>
 </p>
+
+## 💬 Where to talk
+- Bug → Issues
+- Feature request / idea → Discussions
+## 📄 License
+MIT
