@@ -520,3 +520,10 @@ MIT
 - Feature request / idea → Discussions
 ## 📄 License
 MIT
+
+
+## 🎨 Style Note
+Theme customization is supported.
+PR for UI improvement is highly welcome.
+## 📄 License
+MIT
